@@ -2,6 +2,8 @@
 
 Konvertiert einen CSV-Export aus **Nextcloud Passwords** in ein **Bitwarden**-kompatibles JSON-Format zum Importieren.
 
+![](https://github.com/user-attachments/assets/ede0011b-5a17-448e-9c60-20280d0fad7f)
+
 ## Features
 
 - CLI mit [Typer](https://typer.tiangolo.com/) (`--help`, Argumente, Optionen)
